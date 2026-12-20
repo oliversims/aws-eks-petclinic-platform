@@ -17,7 +17,7 @@
 |------------|--------------|------------------|
 | `us-east-1` | `simsoliver.com` | `dev` · `prod` |
 
-> **Note:** This repository is the public portfolio write-up. Application source, Terraform, Helm, Kubernetes manifests, and operator scripts remain in **private** repositories and are available on request. After end-to-end validation, **all AWS infrastructure was destroyed** to avoid ongoing EKS, NAT, and ALB cost. Screenshots below are from that live run.
+> **Note:** This repository is the public portfolio write-up. Application source, Terraform, Helm, Kubernetes manifests, and operator scripts remain in **private** repositories and are available on request. The Claude Code configuration, technical specification, and backlog are published in [`claude-code/`](claude-code/). After end-to-end validation, **all AWS infrastructure was destroyed** to avoid ongoing EKS, NAT, and ALB cost. Screenshots below are from that live run.
 
 ---
 
@@ -137,8 +137,8 @@ Two documents steer almost every change:
 
 | Document | Role |
 |----------|------|
-| `docs/jira-backlog.md` (private platform repo) | Delivery backlog: epics E-0…E-18, story IDs, acceptance criteria, and dependencies (~110 stories). Implementation proceeds **one story at a time**. |
-| `docs/technical-spec.md` (private platform repo) | Source of truth for CIDRs, instance sizes, naming, IRSA, Helm/Argo layout, and security controls. Stories link to spec sections so values are not invented mid-session. |
+| [`docs/jira-backlog.md`](claude-code/docs/jira-backlog.md) | Delivery backlog: epics E-0…E-18, story IDs, acceptance criteria, and dependencies (~110 stories). Implementation proceeds **one story at a time**. |
+| [`docs/technical-spec.md`](claude-code/docs/technical-spec.md) | Source of truth for CIDRs, instance sizes, naming, IRSA, Helm/Argo layout, and security controls. Stories link to spec sections so values are not invented mid-session. |
 
 **Working model**
 
@@ -151,17 +151,19 @@ Epic **E-0 (Claude Code Setup)** was completed first so the AI environment — r
 
 ### Session brief: `CLAUDE.md`
 
-Root `CLAUDE.md` (private platform repo) is the standing brief for every session: repository layout, Terraform/Helm/Argo conventions, non-negotiable security rules, environment differences, CI/CD boundaries, and available MCP tools. That keeps implementation consistent across sessions.
+Root [`CLAUDE.md`](claude-code/CLAUDE.md) is the standing brief for every session: repository layout, Terraform/Helm/Argo conventions, non-negotiable security rules, environment differences, CI/CD boundaries, and available MCP tools. That keeps implementation consistent across sessions.
 
 ### `.claude/` configuration
 
 | Piece | Purpose |
 |-------|---------|
-| **Rules** (`.claude/rules/`) | Path-scoped standards for Terraform, Helm, Argo CD, DNS, observability, Karpenter, security, pipelines, and docs |
-| **Hooks** (`.claude/hooks/` + `settings.json`) | Safety controls: block reckless destroy/`rm -rf` on infra paths, warn on apply without `plan.out`, block committing secrets |
-| **Agents** (`.claude/agents/`) | Read-only reviewers: `terraform-reviewer`, `security-auditor`, `pipeline-reviewer`, `k8s-validator` |
-| **Skills** (`.claude/skills/`) | Repeatable ops playbooks: `/terraform-plan`, `/terraform-apply`, `/security-scan` |
-| **MCP** | Terraform Registry docs, AWS knowledge, pricing estimates, library docs, and ticket-driven flow |
+| **Rules** ([`.claude/rules/`](claude-code/.claude/rules/)) | Path-scoped standards for Terraform, Helm, Argo CD, DNS, observability, Karpenter, security, pipelines, and docs |
+| **Hooks** ([`.claude/hooks/`](claude-code/.claude/hooks/) + [`settings.json`](claude-code/.claude/settings.json)) | Safety controls: block reckless destroy/`rm -rf` on infra paths, warn on apply without `plan.out`, block committing secrets |
+| **Agents** ([`.claude/agents/`](claude-code/.claude/agents/)) | Read-only reviewers: `terraform-reviewer`, `security-auditor`, `pipeline-reviewer`, `k8s-validator`, `doc-reviewer` |
+| **Skills** ([`.claude/skills/`](claude-code/.claude/skills/)) | Repeatable ops playbooks: `/terraform-plan`, `/terraform-apply`, `/security-scan` |
+| **MCP** ([`.mcp.json`](claude-code/.mcp.json)) | Terraform Registry docs, AWS knowledge, pricing estimates, library docs, and ticket-driven flow |
+
+In the published copies, the AWS account ID, alert email, and admin IP are replaced with placeholders. Paths such as `terraform/`, `helm/`, and `scripts/` refer to the private platform repository.
 
 The skill demonstrated here is **designing context, constraints, and review loops** so an assistant produces production-shaped infrastructure instead of one-off scripts.
 

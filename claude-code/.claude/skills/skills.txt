@@ -1,0 +1,15 @@
+SKILLS
+======
+
+Role
+----
+Slash-command playbooks. You start them; Claude follows SKILL.md steps.
+
+Kept in this project
+--------------------
+  /terraform-plan [env]   — init + plan -out plan.out
+  /terraform-apply [env]  — apply saved plan.out
+  /security-scan [module|all] — Checkov on Terraform
+
+Removed (use dev-deploy.txt / kubectl / Argo UI instead):
+  deploy-dev, deploy-prod, smoke-test, logs, rollback, review-terraform

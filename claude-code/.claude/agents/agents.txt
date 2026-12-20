@@ -1,0 +1,22 @@
+AGENTS
+======
+
+Role
+----
+Read-only reviewers Claude can launch as sub-agents.
+They report issues; they do not edit files.
+
+Kept (reusable on other AWS/TF/GitOps projects)
+-----------------------------------------------
+  terraform-reviewer  — .tf security, tags, cost, best practices
+  security-auditor    — secrets, IAM, encryption, network, CI
+  pipeline-reviewer   — GitHub Actions OIDC, tags, no kubectl deploy
+  k8s-validator       — Deployment/Service YAML (probes, resources, labels)
+
+How to use
+----------
+Ask Claude to run the matching reviewer after you change
+Terraform, K8s manifests, security-sensitive files, or workflows.
+
+Copy these four .md files into another project's .claude/agents/
+and adjust naming/path examples as needed.
