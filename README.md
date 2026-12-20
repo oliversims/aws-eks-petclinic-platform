@@ -159,7 +159,7 @@ Root [`CLAUDE.md`](claude-code/CLAUDE.md) is the standing brief for every sessio
 |-------|---------|
 | **Rules** ([`.claude/rules/`](claude-code/.claude/rules/)) | Path-scoped standards for Terraform, Helm, Argo CD, DNS, observability, Karpenter, security, pipelines, and docs |
 | **Hooks** ([`.claude/hooks/`](claude-code/.claude/hooks/) + [`settings.json`](claude-code/.claude/settings.json)) | Safety controls: block reckless destroy/`rm -rf` on infra paths, warn on apply without `plan.out`, block committing secrets |
-| **Agents** ([`.claude/agents/`](claude-code/.claude/agents/)) | Read-only reviewers: `terraform-reviewer`, `security-auditor`, `pipeline-reviewer`, `k8s-validator`, `doc-reviewer` |
+| **Agents** ([`.claude/agents/`](claude-code/.claude/agents/)) | Read-only reviewers: `terraform-reviewer`, `security-auditor`, `pipeline-reviewer`, `k8s-validator`, `doc-reviewer`, `cost-reviewer` |
 | **Skills** ([`.claude/skills/`](claude-code/.claude/skills/)) | Repeatable ops playbooks: `/terraform-plan`, `/terraform-apply`, `/security-scan` |
 | **MCP** ([`.mcp.json`](claude-code/.mcp.json)) | Terraform Registry docs, AWS knowledge, pricing estimates, library docs, and ticket-driven flow |
 

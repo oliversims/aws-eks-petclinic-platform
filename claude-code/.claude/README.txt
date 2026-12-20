@@ -12,7 +12,8 @@ skills/
 
 agents/
   Read-only reviewers (reusable on other projects).
-  Kept: terraform-reviewer, security-auditor, pipeline-reviewer, k8s-validator
+  Kept: terraform-reviewer, security-auditor, pipeline-reviewer, k8s-validator,
+        doc-reviewer, cost-reviewer
   Example: ask Claude to run terraform-reviewer after .tf edits
 
 
