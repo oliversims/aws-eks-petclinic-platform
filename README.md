@@ -4,14 +4,14 @@
   <img src="docs/images/aws-main-logo-2025-orange-arrow-icon-1.png" alt="Amazon Web Services" width="140">
 </p>
 
-**DevOps Platform Portfolio** · **Oliver Sims**
-
 [![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC.svg)](https://www.terraform.io/)
 [![AWS](https://img.shields.io/badge/Cloud-AWS%20us--east--1-232F3E.svg)](https://aws.amazon.com/)
 [![EKS](https://img.shields.io/badge/Orchestration-Amazon%20EKS-FF9900.svg)](https://aws.amazon.com/eks/)
 [![Helm](https://img.shields.io/badge/Packaging-Helm-0F1689.svg)](https://helm.sh/)
 [![Argo CD](https://img.shields.io/badge/CD-Argo%20CD-EF7B4D.svg)](https://argo-cd.readthedocs.io/)
 [![Karpenter](https://img.shields.io/badge/Autoscaling-Karpenter-FFA500.svg)](https://karpenter.sh/)
+
+**DevOps Platform Portfolio** · **Oliver Sims**
 
 | **Region** | **DNS zone** | **Environments** |
 |------------|--------------|------------------|
