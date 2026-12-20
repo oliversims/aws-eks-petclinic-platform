@@ -11,6 +11,8 @@
   <a href="https://helm.sh/"><img src="https://img.shields.io/badge/Packaging-Helm-0F1689.svg" height="24" alt="Helm"></a>
   <a href="https://argo-cd.readthedocs.io/"><img src="https://img.shields.io/badge/CD-Argo%20CD-EF7B4D.svg" height="24" alt="Argo CD"></a>
   <a href="https://karpenter.sh/"><img src="https://img.shields.io/badge/Autoscaling-Karpenter-FFA500.svg" height="24" alt="Karpenter"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF.svg" height="24" alt="GitHub Actions"></a>
+  <a href="https://www.checkov.io/"><img src="https://img.shields.io/badge/Security-Checkov-6E40C9.svg" height="24" alt="Checkov"></a>
 </p>
 
 **DevOps Platform Portfolio** · **Oliver Sims**
